@@ -1,0 +1,20 @@
+# Generated artifacts
+logs/
+*.html
+*.csv
+
+# PowerShell
+*.ps1xml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
